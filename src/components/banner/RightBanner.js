@@ -1,5 +1,5 @@
 import React from 'react'
-import { banner2} from "../../assets/index";
+// import { banner2} from "../../assets/index";
 import { banner3} from "../../assets/index";
 import resume4 from "../../assets/resume4.pdf";
 

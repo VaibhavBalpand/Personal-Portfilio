@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaFacebookF, FaGithub, FaLinkedinIn } from "react-icons/fa";
-import { SiHtml5, SiJavascript, SiReact, SiJava ,SiAmazonaws} from "react-icons/si";
+import { SiHtml5, SiJavascript, SiReact, SiJava} from "react-icons/si";
 
 const Media = () => {
   return (
