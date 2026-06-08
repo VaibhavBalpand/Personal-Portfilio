@@ -76,9 +76,7 @@ const Navbar = () => {
                   <span className="bannerIcon">
                     <FaFacebookF />
                   </span>
-                  {/* <span className="bannerIcon">
-                    <FaTwitter />
-                  </span> */}
+                
                   <span className="bannerIcon">
                     <FaLinkedinIn />
                   </span>
